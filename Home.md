@@ -1,5 +1,3 @@
-# WIKI
-
 ## Home
 
-OpenVPN client + Private Internet Access VPN
+* OpenVPN client + Private Internet Access VPN
