@@ -12,7 +12,8 @@ This script will do the following:
 
 ### Instructions
 
-Running the script is easy. Download `openvpn_pia_setup.sh` then run the following commands:  
+Running the script is easy.  
+Download `openvpn_pia_setup.sh` then run the following commands:  
 
 `sudo chmod 755 openvpn_pia_setup.sh`  
 `sudo ./openvpn_pia_setup.sh`  
