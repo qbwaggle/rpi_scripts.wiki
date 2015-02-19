@@ -21,6 +21,10 @@ Download `install.sh` then run the following commands:
 
 While the script is running you will be asked which PIA VPN server you'd like to connect to (e.g., Netherlands) and you will be prompted for your PIA credentials.
 
+### Uninstall
+
+Download `uninstall.sh` and run `sudo chmod 755 uninstall.h` then `sudo ./uninstall.h`.
+
 ### Do It Yourself (without the script)
 
 The following instructions accomplish the same thing as the script.  
