@@ -13,6 +13,7 @@ This script will do the following:
 ### Instructions
 
 Running the script is easy.  
+
 Download `install.sh` then run the following commands:  
 
 `sudo chmod 755 install.sh`  
