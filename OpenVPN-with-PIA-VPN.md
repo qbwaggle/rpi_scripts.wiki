@@ -76,3 +76,5 @@ Download my 'vpnkillswitch' script and install... this will change your Raspberr
 `chmod 755 /usr/vpnkillswitch/*.sh`  
 `cp /usr/vpnkillswitch/service.sh /etc/init.d/vpnkillswitch`  
 `update-rc.d vpnkillswitch defaults`  
+
+Now restart with `sudo reboot`.
