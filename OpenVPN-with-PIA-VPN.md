@@ -30,12 +30,12 @@ Download `uninstall.sh` and run `sudo chmod 755 uninstall.h` then `sudo ./uninst
 The following instructions accomplish the same thing as the script.  
 (Please note that the contents of this Wiki could be out of date relative to the script.)
 
-First make sure everything is up-to-date:
+First make sure everything is up-to-date:  
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 `sudo apt-get dist-upgrade`  
 
-Next install OpenVPN:
+Next install OpenVPN:  
 `sudo apt-get install openvpn`  
 
 Download PIA config files:  
@@ -62,4 +62,11 @@ Next create a file called 'login.info' which will contain your PIA login and pas
 
 Now we tell OpenVPN to automatically connect at boot:  
 `echo "AUTOSTART=\"$SERVER\"" >> /etc/default/openvpn`  
+
+These next commands will manually change your Raspberry Pi to use PIA DNS servers (to help prevent your ISP DNS leaking your ISP IP address):  
+`cp /etc/dhcp/dhclient.conf /etc/dhcp/dhclient.old`  
+`echo "supersede domain-name-servers 209.222.18.222, 209.222.18.218;" >> /etc/dhcp/dhclient.conf`  
+`echo "supersede domain-search \"127.0.0.1\";" >> /etc/dhcp/dhclient.conf`  
+`echo "supersede domain-name \"127.0.0.1\";" >> /etc/dhcp/dhclient.conf`  
+
 
