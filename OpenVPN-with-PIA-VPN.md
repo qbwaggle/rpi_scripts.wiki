@@ -29,3 +29,37 @@ Download `uninstall.sh` and run `sudo chmod 755 uninstall.h` then `sudo ./uninst
 
 The following instructions accomplish the same thing as the script.  
 (Please note that the contents of this Wiki could be out of date relative to the script.)
+
+First make sure everything is up-to-date:
+`sudo apt-get update`
+`sudo apt-get upgrade`
+`sudo apt-get dist-upgrade`
+
+Next install OpenVPN:
+`sudo apt-get install openvpn`
+
+Download PIA config files:
+`mkdir /etc/openvpn/pia`
+`wget -P /etc/openvpn/pia https://www.privateinternetaccess.com/openvpn/openvpn.zip`
+`unzip /etc/openvpn/pia/openvpn.zip -d /etc/openvpn/pia`
+NOTE: If unzip is not installed then first run `sudo apt-get install unzip`
+
+Decide which PIA server you wish to connect to. In the steps below I'm going to assume the 'Netherlands' server, but please substitute with the server of your choice.
+
+To see server choices:
+`cd /etc/openvpn/pia`
+`ls *.ovpn`
+
+Pick your server, in my case 'Netherlands':
+`cp /etc/openvpn/pia/Netherlands.ovpn /etc/openvpn/Netherlands.conf`
+
+Next create a file called 'login.info' which will contain your PIA login and password. Substitute [login] and [password] (don't include brackets) below with your login credentials:
+`cd /etc/openvpn`
+`echo [login] >> login.info`
+`echo [password] >> login.info`
+`chmod 400 login.info`
+`sed -i 's/auth-user-pass/auth-user-pass login.info/g' "Netherlands.conf"`
+
+Now we tell OpenVPN to automatically connect at boot:
+`echo "AUTOSTART=\"$SERVER\"" >> /etc/default/openvpn`
+
