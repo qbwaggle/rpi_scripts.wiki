@@ -10,4 +10,6 @@ For example:
 `sudo chown -R debian-transmission:debian-transmission ~/complete`  
 `sudo chmod -R 755 ~/complete`
 
+### Accessing from PC/Mac
+
 Transmission Remote GUI [[Link](https://code.google.com/p/transmisson-remote-gui/)]
