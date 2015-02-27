@@ -5,7 +5,7 @@
 
 Edit config file: `/etc/transmission-daemon/settings.json` [[Documentation](https://trac.transmissionbt.com/wiki/EditConfigFiles)]
 
-If you edit the folders (downloads, incomplete, watch) make sure to properly set the permissions.  
+If you edit the folder locations (downloads, incomplete, watch) make sure to properly set the permissions.  
 For example:  
 `sudo chown -R debian-transmission:debian-transmission ~/complete`  
 `sudo chmod -R 755 ~/complete`
