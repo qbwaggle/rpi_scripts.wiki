@@ -9,3 +9,5 @@ If you edit the folder locations (downloads, incomplete, watch) make sure to pro
 For example:  
 `sudo chown -R debian-transmission:debian-transmission ~/complete`  
 `sudo chmod -R 755 ~/complete`
+
+Transmission Remote GUI [[Link](https://code.google.com/p/transmisson-remote-gui/)]
