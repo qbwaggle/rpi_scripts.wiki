@@ -23,7 +23,8 @@ First install dependencies:
 ### Install Deluge
 
 `sudo apt-get install deluged`  
-`sudo apt-get install deluge-console`
+`sudo apt-get install deluge-console`  
+`sudo apt-get install deluge-web`
 
 Start the daemon then close it - this will create the config file:  
 `deluged`  
