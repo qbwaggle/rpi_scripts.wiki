@@ -1,4 +1,4 @@
-### Compile and Install libtorrent 0.16.5
+### Compile & Install: libtorrent 0.16.5
 
 As of this writing, Deluge is bundled with libtorrent 0.15 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 0.16.5 from source.
 
