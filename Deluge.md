@@ -1,0 +1,26 @@
+### Install Deluge
+
+`sudo apt-get install deluged`  
+`sudo apt-get install deluge-console`
+
+### libtorrent
+
+As of this writing, Deluge is bundled with libtorrent 0.15 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 0.16.5 from source.
+
+First install dependencies:  
+`sudo apt-get install libssl-dev`  
+`sudo apt-get install libboost-dev`  
+`sudo apt-get install libboost-system1.50-dev`  
+`sudo apt-get install python-dev`
+
+`wget http://libtorrent.googlecode.com/files/libtorrent-rasterbar-0.16.5.tar.gz`  
+`tar xvzf libtorrent-rasterbar-0.16.5.tar.gz`  
+`cd libtorrent-rasterbar-0.16.5`  
+`./configure --enable-python-binding`  
+`make`  
+`checkinstall`  
+`sudo make install`
+
+`ldconfig -v | grep libtorrent`
+
+`python -c "import libtorrent as lt; print lt.version"`
