@@ -24,3 +24,7 @@ First install dependencies:
 
 `sudo apt-get install deluged`  
 `sudo apt-get install deluge-console`
+
+Start the daemon then close it - this will create the config file:  
+`deluged`  
+`sudo pkill deluged`
