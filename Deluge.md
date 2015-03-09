@@ -1,9 +1,4 @@
-### Install Deluge
-
-`sudo apt-get install deluged`  
-`sudo apt-get install deluge-console`
-
-### libtorrent
+### Compile and Install libtorrent 0.16.5
 
 As of this writing, Deluge is bundled with libtorrent 0.15 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 0.16.5 from source.
 
@@ -24,3 +19,8 @@ First install dependencies:
 `ldconfig -v | grep libtorrent`
 
 `python -c "import libtorrent as lt; print lt.version"`
+
+### Install Deluge
+
+`sudo apt-get install deluged`  
+`sudo apt-get install deluge-console`
