@@ -3,9 +3,15 @@
 As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 1.0.3 from source.
 
 Modify sources.list:  
-`
+`sudo nano /etc/apt/sources.list`  
+Uncomment this line and save then exit:  
+`deb-src http://mirror.ox.ac.uk/sites/archive.ra ... /raspbian/ wheezy main contrib non-free rpi`
 
-First install dependencies:  
+`sudo apt-get update`  
+`sudo apt-get upgrade`
+`sudo apt-get update-dist`
+
+Install dependencies:  
 `sudo apt-get install scons build-essential libboost-filesystem-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-all-dev`
 
 `wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-1.0.3.tar.gz`  
