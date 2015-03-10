@@ -9,10 +9,14 @@ Uncomment this line and save then exit:
 
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
-`sudo apt-get dist-upgrade`
+`sudo apt-get diet-upgrade`
+
+`sudo reboot`
 
 Install dependencies:  
 `sudo apt-get install scons build-essential libboost-filesystem-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-all-dev`
+
+`sudo reboot`
 
 `wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-1.0.3.tar.gz`  
 `tar xvzf libtorrent-rasterbar-1.0.3.tar.gz`  
