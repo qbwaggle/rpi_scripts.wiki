@@ -14,7 +14,7 @@ Uncomment this line and save then exit:
 `sudo reboot`
 
 Install dependencies:  
-`sudo apt-get install scons build-essential libboost-filesystem-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-all-dev`
+`sudo apt-get install scons build-essential libboost-filesystem-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-all-dev checkinstall`
 
 `sudo reboot`
 
