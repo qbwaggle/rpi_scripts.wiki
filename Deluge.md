@@ -26,6 +26,8 @@ NOTE: If the previous step isn't completing without error, try the following com
 `make`  
 `sudo checkinstall`
 
+`sudo reboot`
+
 Check that libtorrent installed:  
 `python -c "import libtorrent as lt; print lt.version"`
 
