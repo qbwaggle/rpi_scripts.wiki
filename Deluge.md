@@ -1,6 +1,6 @@
 ### Compile & Install: libtorrent 1.0.3
 
-As of this writing, Deluge is bundled with libtorrent 0.15 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 1.0.3 from source.
+As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 1.0.3 from source.
 
 First install dependencies:  
 `sudo apt-get install libssl-dev`  
