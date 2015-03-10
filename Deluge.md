@@ -8,8 +8,8 @@ Uncomment this line and save then exit:
 `deb-src http://mirror.ox.ac.uk/sites/archive.ra ... /raspbian/ wheezy main contrib non-free rpi`
 
 `sudo apt-get update`  
-`sudo apt-get upgrade`
-`sudo apt-get update-dist`
+`sudo apt-get upgrade`  
+`sudo apt-get dist-upgrade`
 
 Install dependencies:  
 `sudo apt-get install scons build-essential libboost-filesystem-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-all-dev`
