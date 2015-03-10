@@ -21,8 +21,7 @@ Install dependencies:
 `wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-1.0.3.tar.gz`  
 `tar xvzf libtorrent-rasterbar-1.0.3.tar.gz`  
 `cd libtorrent-rasterbar-1.0.3`  
-`./configure --enable-python-binding`  
-NOTE: If the previous step isn't completing without error, try the following command then re-run: `cp /usr/lib/libboost-python-p27.so.1.49.0 /usr/lib/libboost-python.so`  
+`./configure --enable-python-binding`   
 `make`  
 `sudo checkinstall`
 
