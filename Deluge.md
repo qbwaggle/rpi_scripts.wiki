@@ -9,7 +9,7 @@ Uncomment this line and save then exit:
 
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
-`sudo apt-get diet-upgrade`
+`sudo apt-get dist-upgrade`
 
 `sudo reboot`
 
