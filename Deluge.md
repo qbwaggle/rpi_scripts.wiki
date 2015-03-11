@@ -23,6 +23,10 @@ Install dependencies:
 `tar xvzf libtorrent-rasterbar-1.0.3.tar.gz`  
 `cd libtorrent-rasterbar-1.0.3`  
 `./configure --enable-python-binding`   
+`cd bindings/python/`  
+`python setup.py build`  
+`sudo python setup.py install`  
+`cd ../..`  
 `make`  
 `sudo checkinstall`
 
