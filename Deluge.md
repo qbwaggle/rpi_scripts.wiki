@@ -37,10 +37,11 @@ Check that libtorrent installed:
 
 ### Install Deluge
 
-`sudo apt-get install deluged`  
-`sudo apt-get install deluge-console`  
-`sudo apt-get install deluge-web`
+The version of Deluge that comes packaged with Raspbian has some issues, so I prefer the following method:
 
-Start the daemon then close it - this will create the config file:  
-`deluged`  
-`sudo pkill deluged`
+`sudo nano /etc/apt/sources.list`  
+Add the following:
+`deb http://ppa.launchpad.net/deluge-team/ppa/ubuntu precise main`  
+
+`sudo apt-get update`
+`sudo apt-get install -t precise deluge-common deluged deluge-web deluge-console`
