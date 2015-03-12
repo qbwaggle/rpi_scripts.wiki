@@ -1,47 +1,45 @@
-### Compile & Install: libtorrent 1.0.3
+### Introduction
 
-As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, it's best to compile and install libtorrent 1.0.3 from source.
+As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, this wiki will show you how to install Deluge 1.3.11 and libtorrent 0.16.19 from source.
 
-Modify sources.list:  
+You can follow the instructions below to build from source, or if you are running a Raspberry Pi 2 Model B you can just download the deb packages I posted and install with `sudo dpkg -i <name of package>.deb`
+
+### Dependencies
+
+Let's make sure all the tools needed to build Deluge and libtorrent are installed.  
+First, we need to edit the sources.list file to enable the apt-get build-dep command:  
 `sudo nano /etc/apt/sources.list`  
-Uncomment this line and save then exit:  
+Uncomment the following line then press CTRL+x to save and exit:  
 `deb-src http://mirror.ox.ac.uk/sites/archive.ra ... /raspbian/ wheezy main contrib non-free rpi`
 
+Now run the following commands:  
 `sudo apt-get update`  
 `sudo apt-get upgrade`  
 `sudo apt-get dist-upgrade`
 
-`sudo reboot`
+Now let's get the dependencies:  
+`sudo apt-get build-dep libtorrent-rasterbar`  
+`sudo apt-get build-dep deluge`  
+`sudo apt-get install checkinstall`
 
-Install dependencies:  
-`sudo apt-get install scons build-essential libboost-filesystem-dev libboost-program-options-dev libboost-system-dev libboost-thread-dev libboost-all-dev checkinstall`  
-`sudo apt-get build-dep libtorrent-rasterbar`
+### libtorrent 0.16.19
 
-`sudo reboot`
+Download the source code and unpack:  
+`mkdir ~/src`  
+`cd ~/src`  
+`wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-0.16.19.tar.gz`  
+`tar xvzf libtorrent-rasterbar-0.16.19.tar.gz`
 
-`wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-1.0.3.tar.gz`  
-`tar xvzf libtorrent-rasterbar-1.0.3.tar.gz`  
-`cd libtorrent-rasterbar-1.0.3`  
+Now time to build:  
+`cd libtorrent-rasterbar-0.16.19`  
 `./configure --enable-python-binding`   
-`cd bindings/python/`  
-`python setup.py build`  
-`sudo python setup.py install`  
-`cd ../..`  
-`make`  
-`sudo checkinstall`
-
-`sudo reboot`
+`make` This will take some time... possibly a few hours
+`sudo checkinstall`  
+`sudo ldconfig`
 
 Check that libtorrent installed:  
 `python -c "import libtorrent as lt; print lt.version"`
 
-### Install Deluge
+### Deluge 1.3.11
 
-The version of Deluge that comes packaged with Raspbian has some issues, so I prefer the following method:
-
-`sudo nano /etc/apt/sources.list`  
-Add the following:
-`deb http://ppa.launchpad.net/deluge-team/ppa/ubuntu precise main`  
-
-`sudo apt-get update`
-`sudo apt-get install -t precise deluge-common deluged deluge-web deluge-console`
+Coming soon
