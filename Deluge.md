@@ -33,7 +33,7 @@ Download the source code and unpack:
 Now time to build:  
 `cd libtorrent-rasterbar-0.16.19`  
 `./configure --enable-python-binding`   
-`make` This will take some time... possibly a few hours
+`make` (This will take some time... possibly a few hours)  
 `sudo checkinstall`  
 `sudo ldconfig`
 
