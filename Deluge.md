@@ -38,7 +38,8 @@ Now time to build:
 `sudo ldconfig`
 
 Check that libtorrent installed:  
-`python -c "import libtorrent as lt; print lt.version"`
+`python -c "import libtorrent as lt; print lt.version"`  
+It should output 0.16.19.
 
 ### Deluge 1.3.11
 
