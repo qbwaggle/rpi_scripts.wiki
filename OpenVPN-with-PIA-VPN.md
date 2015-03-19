@@ -52,6 +52,8 @@ To see server choices:
 
 Pick your server, in my case 'Netherlands':  
 `cp /etc/openvpn/pia/Netherlands.ovpn /etc/openvpn/Netherlands.conf`  
+`cp /etc/openvpn/pia/*.crt /etc/openvpn`  
+`cp /etc/openvpn/pia/*.pem /etc/openvpn`
 
 Next create a file called 'login.info' which will contain your PIA login and password. Substitute [login] and [password] (don't include brackets) below with your login credentials:  
 `cd /etc/openvpn`  
@@ -61,7 +63,7 @@ Next create a file called 'login.info' which will contain your PIA login and pas
 `sed -i 's/auth-user-pass/auth-user-pass login.info/g' "Netherlands.conf"`  
 
 Now we tell OpenVPN to automatically connect at boot:  
-`echo "AUTOSTART=\"$SERVER\"" >> /etc/default/openvpn`  
+`echo "AUTOSTART=\"Netherlands\"" >> /etc/default/openvpn`  
 
 These next commands will manually change your Raspberry Pi to use PIA DNS servers (to help prevent your ISP DNS leaking your ISP IP address):  
 `cp /etc/dhcp/dhclient.conf /etc/dhcp/dhclient.old`  
