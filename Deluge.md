@@ -1,6 +1,6 @@
 ### Introduction
 
-As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, this wiki will show you how to install Deluge 1.3.11 and libtorrent 0.16.19 from source.
+As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, this wiki will show you how to install Deluge 1.3.11 and libtorrent 1.0.3 from source.
 
 You can follow the instructions below to build from source, or if you are running a Raspberry Pi 2 Model B you can just download the deb packages I posted and install with `sudo dpkg -i <name of package>.deb`
 
@@ -22,16 +22,16 @@ Now let's get the dependencies:
 `sudo apt-get build-dep deluge`  
 `sudo apt-get install checkinstall`
 
-### libtorrent 0.16.19
+### libtorrent 1.0.3
 
 Download the source code and unpack:  
 `mkdir ~/src`  
 `cd ~/src`  
-`wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-0.16.19.tar.gz`  
-`tar xvzf libtorrent-rasterbar-0.16.19.tar.gz`
+`wget http://downloads.sourceforge.net/project/libtorrent/libtorrent/libtorrent-rasterbar-1.0.3.tar.gz`  
+`tar xvzf libtorrent-rasterbar-1.0.3.tar.gz`
 
 Now time to build:  
-`cd libtorrent-rasterbar-0.16.19`  
+`cd libtorrent-rasterbar-1.0.3`  
 `./configure --enable-python-binding`   
 `make` (This will take some time... possibly a few hours)  
 `sudo checkinstall`  
@@ -39,7 +39,7 @@ Now time to build:
 
 Check that libtorrent installed:  
 `python -c "import libtorrent as lt; print lt.version"`  
-It should output 0.16.19.
+It should output 1.0.3.
 
 ### Deluge 1.3.11
 
