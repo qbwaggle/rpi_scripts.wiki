@@ -1,8 +1,8 @@
 ### Introduction
 
-As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, this wiki will show you how to install Deluge 1.3.11 and libtorrent 1.0.3 from source.
+As of this writing, Deluge is bundled with libtorrent 0.15.10 which has some issues that cause Deluge to crash and/or behave oddly. Therefore, this wiki will show you how to install Deluge 1.3.11 and libtorrent 1.0.3 from source. However, on my Raspberry Pi 2 Model B, even after compiling from source I still have some issues. It works, but still seems to crash more frequently than I'd like (and I get some errors in the log that I can't quite pin down). But it seems users with Raspberry Pi 1 have more success.
 
-You can follow the instructions below to build from source, or if you are running a Raspberry Pi 2 Model B you can just download the deb packages I posted and install with `sudo dpkg -i <name of package>.deb`
+You can follow the instructions below to build from source, or if you are running a Raspberry Pi 2 Model B you can just download the deb packages I posted and install with `sudo dpkg -i <name of package>.deb` (sorry - I still need to upload my deb package)
 
 ### Dependencies
 
