@@ -7,7 +7,7 @@ FYI - my instructions are heavily based on [this How To Geek tutorial](http://ww
 
 Run deluged once and then stop it, just to make sure the config files are created:  
 `duluged`  
-`pkill deluged`
+`sudo pkill deluged`
 
 Now edit the auth file and enter your username ("pi" by default on Raspberry Pi) and choose a password (it can be anything):  
 `sudo nano ~/.config/deluge/auth`  
@@ -16,3 +16,13 @@ Add the following, replacing <user> and <password> as instructed above:
 For example: `pi:mysecretpassword:10`  
 Save and exit nano.
 
+Back at the command prompt, enter the following commands to launch deluged and deluge-console:  
+`deluged`  
+`deluge-console`  
+Now type the following three commands:  
+`config -s allow_remote True`  
+`config allow_remote`  
+`exit`
+Now restart deluged again:  
+`sudo pkill deluged`  
+`deluged`
