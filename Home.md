@@ -1,8 +1,5 @@
-### Scripts Index
+### Introduction
 
-* OpenVPN client + Private Internet Access VPN [[Wiki](https://github.com/qbwaggle/rpi_scripts/wiki/OpenVPN-with-PIA-VPN)] [[Source](https://github.com/qbwaggle/vpnkillswitch/tree/master/openvpn_pia)]
-* Deluge daemon (coming soon)
+Check out the Wiki pages for info and instructions.
 
-### Other Pages
-
-* Getting AX88179 chip based USB NICs working [[Wiki](https://github.com/qbwaggle/rpi_scripts/wiki/AX88179-USB-NIC)]
+Disclaimer: I am not a Linux expert. I document my experiences for two reasons: (1) So I can retrace my steps if I ever need to do this again and (2) maybe someone out there is trying to accomplish the same thing as me, and maybe my experience can help him/her. I leaned heavily on other resources / tutorials on the web, and I tried to credit those sites on the [Acknowledgements page](https://github.com/qbwaggle/vpnkillswitch/wiki/Acknowledgements).
