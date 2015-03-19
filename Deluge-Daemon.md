@@ -3,7 +3,7 @@
 I'm assuming you have Deluge installed on your system. If not, you can do so with the following command:  
 `sudo apt-get install deluge-common deluged deluge-console deluge-web`
 
-FYI - my instructions are heavily based on [this How To Geek tutorial](http://www.howtogeek.com/142044/how-to-turn-a-raspberry-pi-into-an-always-on-bittorrent-box/).
+FYI - my instructions are heavily based on [this How To Geek tutorial](http://www.howtogeek.com/142044/how-to-turn-a-raspberry-pi-into-an-always-on-bittorrent-box/). If my instructions are moving too quickly, try this link for more details.
 
 Run deluged once and then stop it, just to make sure the config files are created:  
 `duluged`  
@@ -22,7 +22,10 @@ Back at the command prompt, enter the following commands to launch deluged and d
 Now type the following three commands:  
 `config -s allow_remote True`  
 `config allow_remote`  
-`exit`
+`exit`  
 Now restart deluged again:  
 `sudo pkill deluged`  
 `deluged`
+
+You can now launch Deluge from another machine (first change to Thin Client mode by unselecting "Classic Mode" under Preferences-Interface). Then use the Connection Manager to connect the daemon. You can now also modify your deluged settings, such as download folders and bandwidth preferences. If you're able to connect to your daemon, let's move on and make Deluge automatically launch at startup.
+
