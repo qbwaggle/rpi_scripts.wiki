@@ -70,7 +70,7 @@ These next commands will manually change your Raspberry Pi to use PIA DNS server
 `echo "supersede domain-name-servers 209.222.18.222, 209.222.18.218;" >> /etc/dhcp/dhclient.conf`  
 `echo "supersede domain-search \"127.0.0.1\";" >> /etc/dhcp/dhclient.conf`  
 `echo "supersede domain-name \"127.0.0.1\";" >> /etc/dhcp/dhclient.conf`  
-NOTE: The preceding instructions assume you do not have resolvconf installed on your system. If you do, the required steps could be different.
+NOTE: The preceding instructions for DNS servers assume you do not have resolvconf installed on your system. If you do, the required steps could be different.
 
 Download my 'vpnkillswitch' script and install... this will change your Raspberry Pi firewall rules to only allow communication through the VPN connection. It will also attempt to re-connect the VPN if it is disconnected for whatever reason:  
 `mkdir /usr/vpnkillswitch`  
