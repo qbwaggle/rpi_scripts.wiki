@@ -20,7 +20,8 @@ Now run the following commands:
 Now let's get the dependencies:  
 `sudo apt-get build-dep libtorrent-rasterbar`  
 `sudo apt-get build-dep deluge`  
-`sudo apt-get install checkinstall`
+`sudo apt-get install check install`  
+`sudo apt-get install python python-twisted python-openssl python-setuptools intltool python-xdg python-chardet geoip-database python-libtorrent python-notify python-pygame python-glade2 librsvg2-common xdg-utils python-mako`
 
 ### libtorrent 1.0.3
 
