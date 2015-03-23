@@ -41,7 +41,8 @@ Change `DELUGED_USER="pi" # !!!CHANGE THIS!!!!` to the username you previously u
 `sudo update-rc.d deluge-daemon defaults`  
 NOTE: If you built Deluge from source, the binaries were likely installed to /usr/local/bin - and therefore we need to update the deluge-daemon file:  
 `nano /etc/init.d/deluge-daemon`  
-Change DAEMON1 to `/usr/local/bin/deluged` and DAEMON2 to `usr/local/bin/deluge-web`
+Change DAEMON1 to `/usr/local/bin/deluged`  
+and DAEMON2 to `usr/local/bin/deluge-web`
 
 That's it. Time to reboot.  
 `sudo reboot`
