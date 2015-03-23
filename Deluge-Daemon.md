@@ -27,6 +27,8 @@ Now restart deluged again:
 `sudo pkill deluged`  
 `deluged`
 
+### The Daemon
+
 You can now launch Deluge from another machine (first change to Thin Client mode by unselecting "Classic Mode" under Preferences-Interface). Then use the Connection Manager to connect the daemon. You can now also modify your deluged settings, such as download folders and bandwidth preferences. If you're able to connect to your daemon, let's move on and make Deluge automatically launch at startup.
 
 `sudo wget -O /etc/default/deluge-daemon http://cdn3.howtogeek.com/wp-content/uploads/gg/up/sshot5151a8c86fb85.txt`  
@@ -36,7 +38,9 @@ Change `DELUGED_USER="pi" # !!!CHANGE THIS!!!!` to the username you previously u
 
 `sudo wget -O /etc/init.d/deluge-daemon http://cdn3.howtogeek.com/wp-content/uploads/gg/up/sshot5151aa042ad11.txt`  
 `sudo chmod 755 /etc/init.d/deluge-daemon`  
-`sudo update-rc.d deluge-daemon defaults`
+`sudo update-rc.d deluge-daemon defaults`  
+NOTE: If you built Deluge from source, the binaries were likely installed to /usr/local/bin - and therefore we need to update the deluge-daemon file:  
+`nano /etc/init.d/deluge-daemon` and change DAEMON1 to `/usr/local/bin/deluged` and DAEMON2 to `usr/local/bin/deluge-web`
 
 That's it. Time to reboot.  
 `sudo reboot`
