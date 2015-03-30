@@ -42,4 +42,4 @@ It should output 1.0.3.
 
 ### Deluge 1.3.11
 
-Coming soon
+Coming soon... But basically just follow [these instructions](http://dev.deluge-torrent.org/wiki/Installing/Source).
