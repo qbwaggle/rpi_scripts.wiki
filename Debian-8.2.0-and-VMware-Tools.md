@@ -18,3 +18,5 @@ Under "Virtual Machine" in the menu bar, choose "Install VMware Tools".
 `./vmware-install.pl`  
 
 Hit ENTER several times at the prompts to complete the install.
+
+After sharing a folder in the settings, it appears on the guest OS at /mnt/hgfs/
