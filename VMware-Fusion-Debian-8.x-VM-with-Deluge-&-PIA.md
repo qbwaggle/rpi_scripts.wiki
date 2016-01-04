@@ -9,6 +9,8 @@ c. During the install, do not choose a desktop environment (everything will be d
 
 ### 2. VMware Tools
 
+
+
 ### 3. OpenVPN
 
 ### 4. Deluge
