@@ -77,8 +77,40 @@ f. Reboot with `reboot`
 ### 4. Deluge
 
 a. Install deluge:
+  
+`apt-get install deluge-common deluged deluge-console deluge-web`
 
-`apt-get install deluge`
+b. Run deluged once and then stop it, just to make sure the config files are created:
+
+`duluged`  
+`pkill deluged`
+
+c. Now edit the auth file and enter your username ("pi" by default on Raspberry Pi) and choose a password (it can be anything):
+
+`sudo nano ~/.config/deluge/auth`
+
+Add the following, replacing <user> and <password> as instructed above:  
+`<user>:<password>:10`  
+For example: `pi:mysecretpassword:10`  
+Save and exit nano.
+
+d. Back at the command prompt, enter the following commands to launch deluged and deluge-console:
+
+`deluged`  
+`deluge-console`
+
+Now type the following three commands:  
+`config -s allow_remote True`  
+`config allow_remote`  
+`exit`
+
+Now restart deluged again:  
+`pkill deluged`  
+`deluged`
+
+e. You can now launch Deluge from another machine (first change to Thin Client mode by unselecting "Classic Mode" under Preferences-Interface). Then use the Connection Manager to connect the daemon. You can now also modify your deluged settings, such as download folders and bandwidth preferences.
+ 
+`sudo reboot`
 
 ### 5. VPN Kill Switch
 
