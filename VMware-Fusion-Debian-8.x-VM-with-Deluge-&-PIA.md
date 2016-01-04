@@ -109,8 +109,6 @@ Now restart deluged again:
 `deluged`
 
 e. You can now launch Deluge from another machine (first change to Thin Client mode by unselecting "Classic Mode" under Preferences-Interface). Then use the Connection Manager to connect the daemon. You can now also modify your deluged settings, such as download folders and bandwidth preferences.
- 
-`sudo reboot`
 
 ### 5. VPN Kill Switch
 
