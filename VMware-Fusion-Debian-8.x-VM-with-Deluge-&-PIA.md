@@ -110,14 +110,13 @@ Now restart deluged again:
 
 e. You can now launch Deluge from another machine (first change to Thin Client mode by unselecting "Classic Mode" under Preferences-Interface). Then use the Connection Manager to connect the daemon. You can now also modify your deluged settings, such as download folders and bandwidth preferences.
 
-### 5. VPN Kill Switch
+### 5. VPNKillSwitch
 
-Download my 'vpnkillswitch' script and install... this will change your Raspberry Pi firewall rules to only allow communication through the VPN connection. It will also attempt to re-connect the VPN if it is disconnected for whatever reason:  
 `mkdir /usr/vpnkillswitch`  
-`wget -P /usr/vpnkillswitch https://raw.githubusercontent.com/qbwaggle/vpnkillswitch/master/service.sh`  
-`wget -P /usr/vpnkillswitch https://raw.githubusercontent.com/qbwaggle/vpnkillswitch/master/run.sh`  
-`chmod 755 /usr/vpnkillswitch/*.sh`  
-`cp /usr/vpnkillswitch/service.sh /etc/init.d/vpnkillswitch`  
-`update-rc.d vpnkillswitch defaults`  
+`wget -P /usr/vpnkillswitch https://raw.githubusercontent.com/qbwaggle/vpnkillswitch/master/vpnkillswitch.sh`   
+`chmod 755 /usr/vpnkillswitch/*.sh`
 
-Now restart with `sudo reboot`.
+`nano /etc/crontab`  
+Add `*/1 * * * * root /usr/vpnkillswitch/vpnkillswitch.sh` to the end of crontab.
+
+Reboot with `reboot`.
