@@ -53,7 +53,7 @@ Pick your server, in my case 'Netherlands':
 `cp /etc/openvpn/pia/*.crt /etc/openvpn`  
 `cp /etc/openvpn/pia/*.pem /etc/openvpn`
 
-d. Next create a file called 'login.info' which will contain your PIA login and password. Substitute [login] and __[password__] (don't include brackets) below with your login credentials:
+d. Next create a file called 'login.info' which will contain your PIA login and password. Substitute *login* and __[password__] (don't include brackets) below with your login credentials:
 
 `cd /etc/openvpn`  
 `echo [login] >> login.info`  
