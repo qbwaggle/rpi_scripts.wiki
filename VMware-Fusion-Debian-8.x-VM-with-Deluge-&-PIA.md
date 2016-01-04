@@ -89,8 +89,8 @@ c. Now edit the auth file and enter your username ("pi" by default on Raspberry 
 
 `sudo nano ~/.config/deluge/auth`
 
-Add the following, replacing <user> and <password> as instructed above:  
-`<user>:<password>:10`  
+Add the following, replacing **user** and **password** as instructed above:  
+`user:password:10`  
 For example: `pi:mysecretpassword:10`  
 Save and exit nano.
 
