@@ -56,8 +56,8 @@ Pick your server, in my case 'Netherlands':
 d. Next create a file called 'login.info' which will contain your PIA login and password. Substitute **login** and **password** below with your login credentials:
 
 `cd /etc/openvpn`  
-`echo [login] >> login.info`  
-`echo [password] >> login.info`  
+`echo login >> login.info`  
+`echo password >> login.info`  
 `chmod 400 login.info`  
 `sed -i 's/auth-user-pass/auth-user-pass login.info/g' "Netherlands.conf"`  
 
